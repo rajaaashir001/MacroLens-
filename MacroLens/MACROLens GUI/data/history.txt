@@ -1,0 +1,2 @@
+17-Dec-2026 06:06 | Relationship Exports (% of GDP) vs Real GDP growth (%) | Pearson r | -0.2427 (n=10)
+17-Dec-2026 06:06 | Relationship Unemployment (%) vs Real GDP growth (%) | Pearson r | -0.7430 (n=10)
