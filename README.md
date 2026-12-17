@@ -19,16 +19,16 @@ All data structures and algorithms (dynamic array, linked list, stack, queue, bi
 
 ## Which Version Should I Run?
 
-| Folder | What it is | Language | Use it for |
-|---|---|---|---|
-| [`MacroLens/Console_Based/multi_file`](MacroLens/Console_Based/multi_file) | The console program, split into many files (easy to read) | C++ | Console version. Run `main.cpp` |
-| [`MacroLens/Console_Based/single_file`](MacroLens/Console_Based/single_file) | The same console program in **one file** (`MacroLens.cpp`) | C++ | Easier to run. Use it if the multi-file version gives a problem |
-| [`MacroLens/GUI`](MacroLens/GUI) | A graphical (window) version | Python | GUI version. Run `macrolens_gui.py` |
+| Folder | What it is | Language | Use it for | Click Me |
+|---|---|---|---|---|
+| `MacroLens_Console_CPP/multi_file` | The console program, split into many files (easy to read) | C++ | Console version. Run `main.cpp` | [👉 Open Folder](MacroLens/MacroLens_Console_CPP) |
+| `MacroLens_Console_CPP/single_file` | The same console program in **one file** (`MacroLens.cpp`) | C++ | Easier to run. Use it if the multi-file version gives a problem | [👉 Open Folder](MacroLens/MacroLens_Console_CPP) |
+| `MACROLens GUI` | A graphical (window) version | Python | GUI version. Run `macrolens_gui.py` | [👉 Open Folder](MacroLens/MACROLens%20GUI) |
 
 The folders have their own **README** files with the full steps to run:
 
-- [Console version (multi_file and single_file)](MacroLens/Console_Based/README.md)
-- [GUI version](MacroLens/GUI/README.md)
+- [Console version (multi_file and single_file)](MacroLens/MacroLens_Console_CPP/README_Console.md)
+- [GUI version](MacroLens/MACROLens%20GUI/README_GUI.md)
 
 ## Quick Start
 
