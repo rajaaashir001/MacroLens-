@@ -2,7 +2,9 @@
 ### Pakistan Macroeconomic Analysis & Intelligence Portal
 
 **Course:** Data Structures and Algorithms (CSC-211)
+
 **University:** COMSATS University Islamabad
+
 **Instructor:** Ms Manahil
 
 ## Group Members
