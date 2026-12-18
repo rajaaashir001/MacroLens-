@@ -1,5 +1,5 @@
 # MacroLens
-### Pakistan Macroeconomic Analysis & Intelligence PortalASH
+### Pakistan Macroeconomic Analysis & Intelligence Portal
 
 **Course:** Data Structures and Algorithms (CSC-211)
 
